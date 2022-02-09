@@ -8,7 +8,7 @@
 
 ## System Architecture
 PC Checker의 시스템 아키텍처는 다음과 같습니다.
-![pcchecker_system_architecture](http://team.hamonikr.org:18090/download/attachments/18415694/Untitled%20Workspace.png?version=1&modificationDate=1631116824811&api=v2)
+![스크린샷, 2022-02-09 17-10-13](https://user-images.githubusercontent.com/55476302/153153019-09a9f44c-66f0-4d5d-b675-1d83dd0bc927.png)
 
 ## Contributing Guideline
 다음 사항에 대해 참여하실 수 있습니다.
